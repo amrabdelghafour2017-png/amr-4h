@@ -4,7 +4,7 @@ input.onButtonPressed(Button.A, function () {
     basic.showString("meesi")
     basic.showString("mo salah")
     basic.showLeds(`
-        # . # . #
+        # # # # #
         . . # . .
         . . # . .
         # # # # #
